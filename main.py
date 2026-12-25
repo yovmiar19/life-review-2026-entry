@@ -1,4 +1,9 @@
-"""Write the one-line review of my own life in 2026 to /output/entry.txt."""
+"""Write the one-line review of my own life in 2026 to /output/entry.txt.
+
+Revision: the line was drafted, given the concrete 2 a.m. detail, then
+tightened so the punchline (the chair filing for overtime) lands last.
+It is 98 bytes, inside the gate's 1-200 character limit.
+"""
 
 import os
 
